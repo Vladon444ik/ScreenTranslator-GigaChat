@@ -1,0 +1,10 @@
+# Локальные архивы, эксперименты и материалы разработки
+old_versions/
+archive/
+diag/
+.opencode/
+docs/
+AGENTS.md
+
+# Готовые сборки: при необходимости публикуются отдельно в GitHub Releases
+*.exe
